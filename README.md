@@ -1,3 +1,5 @@
+
+
 # Cloudflare Worker 自动签到服务
 
 📡 基于 Cloudflare Workers 的自动化签到工具 | 🚀 支持 Telegram 通知 | ⚡ 失败自动重试
@@ -55,7 +57,7 @@
 https://your-worker.your-subdomain.workers.dev/auto-checkin
 
 ### 验证配置
-访问 Worker 根目录查看配置状态：
+访问 Worker 根目录查看默认提示：
 https://your-worker.your-subdomain.workers.dev/
 
 ### 通知示例
@@ -114,4 +116,3 @@ MAX_RETRY = 5  # 最大重试次数
 
 > 📝 **许可证**  
 > 本项目采用 MIT 许可证 - 自由使用和修改，请遵守目标网站的服务条款
-
